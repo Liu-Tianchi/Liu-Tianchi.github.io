@@ -43,6 +43,7 @@ const SITE = {
      summed over the collection's models are fetched at runtime; these are fallbacks. */
   hf: {
     "qvac/visionpsy":     34257,
+    "qvac/visionpsy2":    22393,
     "qvac/transcribepsy": 1063,
   },
 };
@@ -70,6 +71,9 @@ const STATS = {
 
 /* ----------------------------------------------------------------------- */
 const NEWS = [
+  { date: "2026", type: "release", hf: "qvac/visionpsy2",
+    en: 'Released <a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" rel="noopener"><b>VisionPsy2</b></a> (850M &amp; 490M), sub-billion on-device vision-language models.',
+    zh: '发布端侧视觉语言模型 <a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" rel="noopener"><b>VisionPsy2</b></a>（850M 与 490M）。' },
   { date: "2026", type: "service",
     en: 'Honored to serve as an <b>Area Chair</b> for <b>ACL Rolling Review (ARR)</b>.',
     zh: '很荣幸担任 <b>ACL Rolling Review (ARR)</b> <b>领域主席（Area Chair）</b>。' },
@@ -77,8 +81,8 @@ const NEWS = [
     en: 'Happy to share that <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a> is now listed on the <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener"><b>Open ASR Leaderboard</b></a>, on the <b>Pareto frontier</b> of model size and WER in its <b>Multilingual track</b> of German, French, Italian, Spanish, Portuguese and Dutch.',
     zh: '很开心地分享：<a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a> 已登上 <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener"><b>Open ASR Leaderboard</b></a>，在<b>多语种赛道</b>（德语、法语、意大利语、西班牙语、葡萄牙语、荷兰语）中位于模型规模与 WER 的<b>帕累托前沿</b>。' },
   { date: "2026", type: "release", hf: "qvac/transcribepsy",
-    en: 'Released <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a>, on-device ASR models running at <b>360×+ real-time speed on iPhone</b> with no cloud connection, under the <b>Apache 2.0</b> license to support research and education.',
-    zh: '发布端侧语音识别模型 <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a>，在 iPhone 上实现 <b>360 倍以上实时速度</b>，完全离线、无需云端连接；以 <b>Apache 2.0</b> 协议开源，希望助力科研与教育。' },
+    en: 'Released <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a>, ASR models running at <b>360×+ real-time speed on iPhone</b>.',
+    zh: '发布语音识别模型 <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a>，在 iPhone 上实现 <b>360 倍以上实时速度</b>。' },
   { date: "2026", type: "paper",
     en: '<a href="https://aclanthology.org/2026.emnlp-main.736/" target="_blank" rel="noopener"><b>EmoTra-TTS</b></a> selected for <b>oral presentation</b> 🏆 at <b>EMNLP 2026</b>.',
     zh: '<a href="https://aclanthology.org/2026.emnlp-main.736/" target="_blank" rel="noopener"><b>EmoTra-TTS</b></a> 入选 <b>EMNLP 2026</b> <b>口头报告（Oral）</b>🏆。' },
@@ -172,6 +176,7 @@ const VENUES = {
   SPL:          { name: "IEEE SPL",     kind: "journal",  tier: "n",    rank: "CCF-C · 中科院 SCI 3 区 · JCR 2 区" },
   JSJU:         { name: "J. SJTU (Sci.)", kind: "journal", tier: "n", rank: null },
   PREPRINT:     { name: "Preprint",     kind: "preprint", tier: "pre",  rank: null },
+  TECHREPORT:   { name: "Technical Report", kind: "preprint", tier: "pre", rank: null },
   THESIS:       { name: "Ph.D. Thesis", kind: "preprint", tier: "pre",  rank: null },
 };
 
@@ -507,7 +512,7 @@ const PUBLICATIONS = [
   {
     authors: "Z. Song, **Tianchi Liu**, T. Wang, C. Xu, Y. Guo, H. Li",
     title: "Diagnose, Then Refine: A Closed-Loop TTS System with AudioLLM-guided Correction",
-    venue: "EMNLP", year: 2026, cat: "tts", corr: true,
+    venue: "EMNLP", year: 2026, cat: "tts", corr: true, award: "Best Paper Award (Third parties)",
     tasks: ["TTS"], method: { en: "Closed-Loop Correction", zh: "闭环纠错" },
     links: [
       { label: "arXiv", url: "https://arxiv.org/pdf/2608.28970" },
@@ -524,6 +529,17 @@ const PUBLICATIONS = [
   },
 
   /* ---------- ASR ---------- */
+  {
+    authors: "**Tianchi Liu**, N. Moratelli, ..., A. Nazir",
+    title: "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+    venue: "TECHREPORT", year: 2026, cat: "asr", hf: "qvac/transcribepsy",
+    tasks: ["ASR"], method: { en: "On-Device · Pareto-Optimal", zh: "端侧部署 · 帕累托最优" },
+    links: [
+      { label: "arXiv", url: "https://arxiv.org/abs/2612.01891" },
+      { label: "Hugging Face", url: "https://huggingface.co/collections/qvac/transcribepsy" },
+      { label: "Code", url: "https://github.com/tether-ai-research/qvac-transcribePsy" },
+    ],
+  },
   {
     authors: "**Tianchi Liu**, N. Moratelli, ..., A. Nazir",
     title: "CAFE: Confining Feature Distillation to Language-Routed Adapters for Compact Multilingual Automatic Speech Recognition",
@@ -578,6 +594,8 @@ const OPENSOURCE = [
     en: "Lightweight anti-spoofing backbone (TIFS'25).", zh: "轻量级反欺骗骨干网络（TIFS'25）。" },
   { name: "EmoTra-TTS", repo: "Liu-Tianchi/EmoTra-TTS",
     en: "Smooth intra-utterance emotion transitions for TTS (EMNLP'26).", zh: "语音合成的句内平滑情感过渡（EMNLP'26）。" },
+  { name: "VisionPsy2", repo: "tether-ai-research/qvac-visionpsy2", hf: "qvac/visionpsy2", stars: false,
+    en: "Sub-billion vision-language models (850M / 490M) for on-device use.", zh: "面向端侧部署的亚十亿参数视觉语言模型（850M / 490M）。" },
   { name: "VisionPsy", repo: "tether-ai-research/qvac-visionpsy-nano", hf: "qvac/visionpsy", stars: false,
     en: "Sub-billion vision-language models for on-device use.", zh: "面向端侧部署的亚十亿参数视觉语言模型。" },
   { name: "TranscribePsy", repo: "tether-ai-research/qvac-transcribePsy", hf: "qvac/transcribepsy", stars: false,
@@ -587,6 +605,7 @@ const OPENSOURCE = [
 /* ----------------------------------------------------------------------- */
 const AWARDS = {
   en: [
+    { icon: "🥇", text: "<b>Best Student Paper Award</b> (1 / year), Nanyang Speech Technology Forum, 2026 (corresponding author)" },
     { icon: "🥇", text: "<b>Best Paper Award</b> (1 paper only), APSIPA ASC, 2025 (co-author)" },
     { icon: "🥈", text: "<b>Silver Award</b>, Tencent AI Application Award, Tencent, 2025" },
     { icon: "🥇", text: "<b>Best Student Paper Award</b> (1 / year), PREMIA, 2024" },
@@ -597,6 +616,7 @@ const AWARDS = {
     { icon: "🎖️", text: "<b>5th place</b> / 128 teams, NIST FRVT — Face Mask Effects, 2020" },
   ],
   zh: [
+    { icon: "🥇", text: "<b>最佳学生论文奖</b>（每年 1 名），Nanyang Speech Technology Forum, 2026（通讯作者）" },
     { icon: "🥇", text: "<b>最佳论文奖</b>（全场唯一），APSIPA ASC, 2025（合作者）" },
     { icon: "🥈", text: "<b>腾讯 AI 应用大赛 银奖</b>，Tencent, 2025" },
     { icon: "🥇", text: "<b>最佳学生论文奖</b>（每年 1 名），PREMIA, 2024" },
