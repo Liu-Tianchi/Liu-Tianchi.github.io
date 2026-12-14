@@ -121,7 +121,7 @@
     $("#eduList").innerHTML = EDUCATION[lang].map((e) => `
       <li><div class="t-period">${e.period}</div><div class="t-role">${e.deg}</div><div class="t-org">${e.org}</div></li>`).join("");
     $("#expList").innerHTML = EXPERIENCE[lang].map((e) => `
-      <li><div class="t-period">${e.period}</div><div class="t-role">${e.role}</div><div class="t-org">${e.org}</div></li>`).join("");
+      <li><div class="t-period">${e.period}</div><div class="t-role">${e.role}</div><div class="t-org">${e.org}</div>${e.note ? `<div class="t-note">${e.note}</div>` : ""}</li>`).join("");
   }
 
   /* ---------------- SELECTED ---------------- */

@@ -10,14 +10,16 @@ const SITE = {
   footerName: { en: "Tianchi Liu",     zh: "Tianchi Liu · 柳天驰" },
   roles: {
     en: [
+      "AI Scientist @ Tether AI Research",
       "Ph.D. @ National University of Singapore",
       "Ex-Tencent, Singapore · Project Up Talent Programme",
-      "Ex-A*STAR, Singapore",
+      "Ex-A*STAR, Singapore · MERaLiON Team",
     ],
     zh: [
+      "Tether AI Research AI 科学家",
       "新加坡国立大学 博士",
       "前腾讯（新加坡）高级研究员 · 青云计划",
-      "前新加坡 A*STAR 研究员",
+      "前新加坡 A*STAR 研究员 · MERaLiON 团队",
     ],
   },
   tagline: {
@@ -45,13 +47,14 @@ const SITE = {
     "qvac/visionpsy":     34257,
     "qvac/visionpsy2":    22393,
     "qvac/transcribepsy": 1063,
+    "qvac/transcribepsy2": 3452,
   },
 };
 
 /* ----------------------------------------------------------------------- */
 const BIO = {
-  en: `I was a Senior Researcher at <b>Tencent Singapore</b>, selected for the <i>'Project Up' (青云计划)</i> talent programme, where I worked on <b>Speech Synthesis &amp; Speech Generative AI</b>. I received my Ph.D. from the <b>National University of Singapore (NUS)</b>, advised by Prof. <a href="https://scholar.google.com/citations?user=z8_x7C8AAAAJ&hl=en" target="_blank" rel="noopener">Li Haizhou</a> and Prof. <a href="https://scholar.google.com/citations?user=h1-3lSoAAAAJ&hl=en" target="_blank" rel="noopener">Mike Z. Shou</a>. Before Tencent, I was a Senior Research Engineer at <b>A*STAR</b>, Singapore, working on Speech-LLM (MERaLiON Team), speech anti-spoofing, and speaker recognition.`,
-  zh: `我曾任<b>腾讯（新加坡）</b>高级研究员，入选 <i>“青云计划”</i> 人才项目，从事<b>语音合成与语音生成式 AI</b> 研究。我于<b>新加坡国立大学（NUS）</b>获得博士学位，导师为 <a href="https://scholar.google.com/citations?user=z8_x7C8AAAAJ&hl=en" target="_blank" rel="noopener">Li Haizhou</a> 教授与 <a href="https://scholar.google.com/citations?user=h1-3lSoAAAAJ&hl=en" target="_blank" rel="noopener">Mike Z. Shou</a> 教授。加入腾讯前，我在新加坡 <b>A*STAR</b> 担任高级研究工程师，从事语音大模型（MERaLiON 团队）、语音反欺骗与说话人识别研究。`,
+  en: `I was a Senior Researcher at <b>Tencent Singapore</b>, selected for the <i>'Project Up' (青云计划)</i> talent programme, where I worked on <b>Speech Synthesis &amp; Generative AI</b>. I received my Ph.D. from the <b>National University of Singapore (NUS)</b>, advised by Prof. <a href="https://scholar.google.com/citations?user=z8_x7C8AAAAJ&hl=en" target="_blank" rel="noopener">Li Haizhou</a> and Prof. <a href="https://scholar.google.com/citations?user=h1-3lSoAAAAJ&hl=en" target="_blank" rel="noopener">Mike Z. Shou</a>. Before Tencent, I was a Senior Research Engineer at <b>A*STAR</b>, Singapore, working on Speech-LLM (MERaLiON Team), speech anti-spoofing, and speaker recognition.`,
+  zh: `我曾任<b>腾讯（新加坡）</b>高级研究员，入选 <i>“青云计划”</i> 人才项目，从事<b>语音合成与生成式 AI</b> 研究。我于<b>新加坡国立大学（NUS）</b>获得博士学位，导师为 <a href="https://scholar.google.com/citations?user=z8_x7C8AAAAJ&hl=en" target="_blank" rel="noopener">Li Haizhou</a> 教授与 <a href="https://scholar.google.com/citations?user=h1-3lSoAAAAJ&hl=en" target="_blank" rel="noopener">Mike Z. Shou</a> 教授。加入腾讯前，我在新加坡 <b>A*STAR</b> 担任高级研究工程师，从事语音大模型（MERaLiON 团队）、语音反欺骗与说话人识别研究。`,
 };
 
 const STATS = {
@@ -71,6 +74,9 @@ const STATS = {
 
 /* ----------------------------------------------------------------------- */
 const NEWS = [
+  { date: "2026", type: "release", hf: "qvac/transcribepsy2",
+    en: 'Released <a href="https://huggingface.co/collections/qvac/transcribepsy2" target="_blank" rel="noopener"><b>TranscribePsy2</b></a> (0.6B &amp; 250M), covering <b>25 languages</b>, from phone to GPU.',
+    zh: '发布 <a href="https://huggingface.co/collections/qvac/transcribepsy2" target="_blank" rel="noopener"><b>TranscribePsy2</b></a>（0.6B 与 250M），覆盖 <b>25 种语言</b>，从手机到 GPU 均可运行。' },
   { date: "2026", type: "release", hf: "qvac/visionpsy2",
     en: 'Released <a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" rel="noopener"><b>VisionPsy2</b></a> (850M &amp; 490M), sub-billion on-device vision-language models.',
     zh: '发布端侧视觉语言模型 <a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" rel="noopener"><b>VisionPsy2</b></a>（850M 与 490M）。' },
@@ -118,7 +124,7 @@ const RESEARCH = {
     { icon: "🗣️", title: "Speech Processing",
       desc: "Text-to-Speech, Speaker Recognition, Speech Foundation Models, Anti-Spoofing / Deepfake Detection, Target Speaker Extraction." },
     { icon: "🧩", title: "Multi-modal Learning",
-      desc: "Speech-LLM, Audio-Visual understanding and reasoning." },
+      desc: "Speech-LLM, Vision-Language Models (VLM), Audio-Visual understanding and reasoning." },
     { icon: "⚙️", title: "Algorithms",
       desc: "Self-supervised Learning, Disentanglement Learning, Efficient Architectures." },
   ],
@@ -126,7 +132,7 @@ const RESEARCH = {
     { icon: "🗣️", title: "语音处理",
       desc: "语音合成、说话人识别、语音基础模型、反欺骗 / 深度伪造检测、目标说话人提取。" },
     { icon: "🧩", title: "多模态学习",
-      desc: "语音大模型（Speech-LLM）、音视频理解与推理。" },
+      desc: "语音大模型（Speech-LLM）、视觉语言模型（VLM）、音视频理解与推理。" },
     { icon: "⚙️", title: "算法研究",
       desc: "自监督学习、解耦表征学习、高效网络架构。" },
   ],
@@ -145,11 +151,13 @@ const EDUCATION = {
 
 const EXPERIENCE = {
   en: [
+    { period: "2026 – now",    role: "AI Scientist", org: "Tether AI Research", note: "Responsible for the speech domain." },
     { period: "2025 – 2026",   role: "Senior Researcher · 'Project Up' (青云计划)", org: "Tencent, Singapore" },
     { period: "2020 – 2025", role: "Senior Research Engineer", org: "A*STAR, Singapore" },
     { period: "2019 – 2020", role: "AI Scientist", org: "PENSEES R&D Center, Singapore" },
   ],
   zh: [
+    { period: "2026 – 至今",   role: "AI 科学家", org: "Tether AI Research", note: "负责语音方向。" },
     { period: "2025 – 2026",   role: "高级研究员 · 青云计划", org: "Tencent, Singapore" },
     { period: "2020 – 2025", role: "高级研究工程师", org: "A*STAR, Singapore" },
     { period: "2019 – 2020", role: "AI 科学家", org: "PENSEES R&D Center, Singapore" },
@@ -536,6 +544,7 @@ const PUBLICATIONS = [
     tasks: ["ASR"], method: { en: "On-Device · Pareto-Optimal", zh: "端侧部署 · 帕累托最优" },
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2612.01891" },
+      { label: "CAFE", url: "https://arxiv.org/abs/2610.19134" },
       { label: "Hugging Face", url: "https://huggingface.co/collections/qvac/transcribepsy" },
       { label: "Code", url: "https://github.com/tether-ai-research/qvac-transcribePsy" },
     ],
@@ -547,6 +556,7 @@ const PUBLICATIONS = [
     tasks: ["ASR"], method: { en: "Feature Distillation · Adapters", zh: "特征蒸馏 · 适配器" },
     links: [
       { label: "arXiv", url: "https://arxiv.org/abs/2610.19134" },
+      { label: "On-device Report", url: "https://arxiv.org/abs/2612.01891" },
       { label: "Hugging Face", url: "https://huggingface.co/collections/qvac/transcribepsy" },
       { label: "Code", url: "https://github.com/tether-ai-research/qvac-transcribePsy" },
     ],
