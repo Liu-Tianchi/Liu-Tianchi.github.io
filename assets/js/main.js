@@ -220,7 +220,7 @@
   function renderMisc() {
     const g = $("#osGrid"); g.classList.add("stagger");
     g.innerHTML = OPENSOURCE.map((o) => `
-      <a class="os-card" href="https://github.com/${o.repo}" target="_blank" rel="noopener">
+      <a class="os-card" href="${o.url || `https://github.com/${o.repo}`}" target="_blank" rel="noopener">
         <div><div class="os-name">${o.name}</div><div class="os-desc">${o[lang]}</div></div>
         <div class="os-star">${o.stars === false ? "" : `<img src="https://img.shields.io/github/stars/${o.repo}?style=social" alt="stars">`}${o.hf ? `<span class="hf-count">${hfText(o.hf)}</span>` : ""}</div>
       </a>`).join("");

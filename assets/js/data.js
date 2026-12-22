@@ -74,6 +74,9 @@ const STATS = {
 
 /* ----------------------------------------------------------------------- */
 const NEWS = [
+  { date: "2026", type: "release",
+    en: 'Happy to share that <a href="https://huggingface.co/collections/qvac/transcribepsy2" target="_blank" rel="noopener"><b>TranscribePsy2</b></a> is now on the <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener"><b>Open ASR Leaderboard</b></a>, with <b>TranscribePsy2-250M-EU-sub</b> on the <b>Pareto frontier</b> of WER vs. parameter count and WER vs. RTFx in the <b>Multilingual track</b>.',
+    zh: '很开心地分享：<a href="https://huggingface.co/collections/qvac/transcribepsy2" target="_blank" rel="noopener"><b>TranscribePsy2</b></a> 已登上 <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener"><b>Open ASR Leaderboard</b></a>，其中 <b>TranscribePsy2-250M-EU-sub</b> 在<b>多语种赛道</b>的 WER vs. 参数量、WER vs. RTFx 两项上均位于<b>帕累托前沿</b>。' },
   { date: "2026", type: "release", hf: "qvac/transcribepsy2",
     en: 'Released <a href="https://huggingface.co/collections/qvac/transcribepsy2" target="_blank" rel="noopener"><b>TranscribePsy2</b></a> (0.6B &amp; 250M), covering <b>25 languages</b>, from phone to GPU.',
     zh: '发布 <a href="https://huggingface.co/collections/qvac/transcribepsy2" target="_blank" rel="noopener"><b>TranscribePsy2</b></a>（0.6B 与 250M），覆盖 <b>25 种语言</b>，从手机到 GPU 均可运行。' },
@@ -84,8 +87,8 @@ const NEWS = [
     en: 'Honored to serve as an <b>Area Chair</b> for <b>ACL Rolling Review (ARR)</b>.',
     zh: '很荣幸担任 <b>ACL Rolling Review (ARR)</b> <b>领域主席（Area Chair）</b>。' },
   { date: "2026", type: "release",
-    en: 'Happy to share that <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a> is now listed on the <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener"><b>Open ASR Leaderboard</b></a>, on the <b>Pareto frontier</b> of model size and WER in its <b>Multilingual track</b>.',
-    zh: '很开心地分享：<a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a> 已登上 <a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" rel="noopener"><b>Open ASR Leaderboard</b></a>，在<b>多语种赛道</b>中位于模型规模与 WER 的<b>帕累托前沿</b>。' },
+    en: 'Happy to share that <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a> reached the <b>Pareto frontier</b> of size and WER in the <b>Multilingual track</b>.',
+    zh: '很开心地分享：<a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a> 登上<b>多语种赛道</b>模型规模与 WER 的<b>帕累托前沿</b>。' },
   { date: "2026", type: "release", hf: "qvac/transcribepsy",
     en: 'Released <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a>, ASR models running at <b>360×+ real-time speed on iPhone</b>.',
     zh: '发布语音识别模型 <a href="https://huggingface.co/collections/qvac/transcribepsy" target="_blank" rel="noopener"><b>TranscribePsy</b></a>，在 iPhone 上实现 <b>360 倍以上实时速度</b>。' },
@@ -600,6 +603,8 @@ const OPENSOURCE = [
     en: "Curated resources for audio large language models.", zh: "音频大模型资源汇总。" },
   { name: "Audio-FLAN", repo: "lmxue/Audio-FLAN",
     en: "Large-scale audio instruction-tuning dataset.", zh: "大规模音频指令微调数据集。" },
+  { name: "Open ASR Leaderboard (Contributor)", repo: "huggingface/open_asr_leaderboard",
+    en: "Hugging Face's open benchmark for speech recognition models.", zh: "Hugging Face 语音识别模型公开评测榜单（贡献者）。" },
   { name: "Nes2Net", repo: "Liu-Tianchi/Nes2Net",
     en: "Lightweight anti-spoofing backbone (TIFS'25).", zh: "轻量级反欺骗骨干网络（TIFS'25）。" },
   { name: "EmoTra-TTS", repo: "Liu-Tianchi/EmoTra-TTS",
@@ -608,6 +613,8 @@ const OPENSOURCE = [
     en: "Sub-billion vision-language models (850M / 490M) for on-device use.", zh: "面向端侧部署的亚十亿参数视觉语言模型（850M / 490M）。" },
   { name: "VisionPsy", repo: "tether-ai-research/qvac-visionpsy-nano", hf: "qvac/visionpsy", stars: false,
     en: "Sub-billion vision-language models for on-device use.", zh: "面向端侧部署的亚十亿参数视觉语言模型。" },
+  { name: "TranscribePsy2", url: "https://huggingface.co/collections/qvac/transcribepsy2", hf: "qvac/transcribepsy2", stars: false,
+    en: "Multilingual speech recognition (0.6B / 250M), from phone to GPU.", zh: "多语种语音识别模型（0.6B / 250M），从手机到 GPU 均可运行。" },
   { name: "TranscribePsy", repo: "tether-ai-research/qvac-transcribePsy", hf: "qvac/transcribepsy", stars: false,
     en: "Compact multilingual speech recognition for on-device use.", zh: "面向端侧部署的轻量多语种语音识别。" },
 ];
